@@ -1,0 +1,87 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+
+    <!-- Dark Blue Royal Circle Background -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M64,8 C33.1,8 8,33.1 8,64 C8,94.9 33.1,120 64,120 C94.9,120 120,94.9 120,64 C120,33.1 94.9,8 64,8 Z" />
+
+    <!-- Outer Golden Ring Boundary -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M64,14 C36.4,14 14,36.4 14,64 C14,91.6 36.4,114 64,114 C91.6,114 114,91.6 114,64 C114,36.4 91.6,14 64,14 Z" />
+
+    <!-- Inner Golden Accent Ring boundary -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"
+        android:pathData="M64,22 C40.8,22 22,40.8 22,64 C22,87.2 40.8,106 64,106 C87.2,106 106,87.2 106,64 C106,40.8 87.2,22 64,22 Z" />
+
+    <!-- Solid Gold Hub for Dharmachakra -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M64,52 C57.4,52 52,57.4 52,64 C52,70.6 57.4,76 64,76 C70.6,76 76,70.6 76,64 C76,57.4 70.6,52 64,52 Z" />
+
+    <!-- White Inner Rim -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M54,64 A10,10 0 1,1 74,64 A10,10 0 1,1 54,64" />
+
+    <!-- Main Spokes & Wheel Struts (White/Gold) -->
+    <!-- Vertical Spoke -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M64,32 L64,96" />
+
+    <!-- Horizontal Spoke -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M32,64 L96,64" />
+
+    <!-- Diagonal Spokes -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M41.4,41.4 L86.6,86.6" />
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M41.4,86.6 L86.6,41.4" />
+
+    <!-- Decorative Corner Stars (Representing High Quality Service standards) -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M30,30 L32,34 L36,34 L33,37 L34,41 L30,39 L26,41 L27,37 L24,34 L28,34 Z" />
+
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M98,30 L100,34 L104,34 L101,37 L102,41 L98,39 L94,41 L95,37 L92,34 L96,34 Z" />
+
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M30,98 L32,102 L36,102 L33,105 L34,109 L30,107 L26,109 L27,105 L24,102 L28,102 Z" />
+
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M98,98 L100,102 L104,102 L101,105 L102,109 L98,107 L94,109 L95,105 L92,102 L96,102 Z" />
+
+    <!-- Little Core Center Hub Dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,61 C62.3,61 61,62.3 61,64 C61,65.7 62.3,67 64,67 C65.7,67 67,65.7 67,64 C67,62.3 65.7,61 64,61 Z" />
+
+</vector>

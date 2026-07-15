@@ -1,0 +1,6 @@
+{
+  "name": "JAY BHEEM E-MITRA UDRASAR",
+  "description": "राजस्थान के नागरिकों को ई-मित्र की सभी सरकारी व गैर-सरकारी सेवाएँ घर बैठे (Doorstep) प्रदान करने वाला ऐप।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
